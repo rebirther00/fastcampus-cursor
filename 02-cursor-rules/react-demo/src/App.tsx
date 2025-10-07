@@ -5,6 +5,7 @@ import ProductDetail from './without-rules/pages/product-detail'
 import ProductDetailWithRules from './with-rules/pages/product-detail'
 import WishlistPage from './with-rules/pages/wishlist'
 import WishlistSummary from './with-rules/widgets/wishlist/WishlistSummary'
+import { Toaster } from '@/components/ui/toaster'
 import './App.css'
 
 function App() {
@@ -67,6 +68,7 @@ function App() {
           </div>
         } />
       </Routes>
+      <Toaster />
     </div>
   )
 }
